@@ -23,7 +23,7 @@ The platform is architected using a modern, decoupled approach, separating the c
 To facilitate accurate data entry and reduce user friction, the platform integrates with external JSON data sources for cascading dropdowns and auto-fill logic. These sources must be fetched dynamically:
 ( Make them into Table no need to use url )
 - **Address Data:** Used for Region, Township, District, and City selections.
-    - _Source:_ `https://raw.githubusercontent.com/mmtool/address/main/mm_address.json`
+    - _Source:_ `https://raw.githubusercontent.com/1994-svg/onboarding_app/refs/heads/main/mm_address.json`
     - _Logic:_ Region selection filters Township. Township selection auto-fills District, City EN, City MM, and Postal Code.
 - **MCC (Merchant Category Code) Data:** Used for classifying the merchant's business type.
     - _Source:_ `https://raw.githubusercontent.com/mmtool/address/main/mm_mcc.json`
